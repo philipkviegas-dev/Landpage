@@ -1,0 +1,178 @@
+
+:root {
+    --cor-primaria: #2C3639;
+    --cor-secundaria: #DCD7C9;
+    --cor-terciaria: #A27B5C;
+    --cor-4: var(--cor-terciaria);
+    --cor-5: var(--cor-terciaria);
+
+    --fonte-principal: 'Time News Rome';
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+}
+
+.strong001 {
+    color: var(--cor-4);
+}
+
+.strong001:hover {
+    color: var(--cor-terciaria);
+}
+
+.strong002 {
+    color: var(--cor-5);
+}
+
+.apresentacao {
+    padding: 8% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.apresentacao_conteudo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.apresentacao_conteudo_titulo {
+    font-size: 2.25rem;
+    text-align: justify;
+}
+
+.apresentacao_conteudo_texto {
+    font-size: 1.5rem;
+    text-align: justify
+}
+
+.apresentacao_links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    justify-content: space-between;
+}
+
+.apresentacao_subtitulo {
+    font-family: 'Courier New', sans-serif;
+    font-size: 1.5rem;
+}
+
+.apresentacao_links_link {
+    width: 30%;
+    text-align: center;
+    border: 2px solid var(--cor-terciaria);
+    border-radius: 8px;
+    font-size: 24px;
+    padding: 21.5px 0px;
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.apresentacao_links_link:hover {
+    background-color: var(--cor-primaria);
+}
+
+.git_icon {
+    width: 20%;
+    height: auto;
+}
+
+.insta_icon {
+    width: 20%;
+    height: auto;
+}
+
+.foto{
+    width: 30%;
+    height: auto;
+    
+}
+footer {
+    color: var(--cor-primaria);
+    background-color: var(--cor-terciaria);
+    padding: 23.5px 0px;
+    text-align: center;
+    font-size: 1.5rem;
+    flex-direction: column-reverse;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.cabecalho {
+    padding: 2% 0% 0% 15%;
+}
+
+.cabecalho_menu {
+    display: flex;
+    gap: 80px;
+
+}
+.cabecalho_menu_link{
+    font-family: var(--fonte-principal), Times, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-terciaria);
+    text-decoration: none;
+}
+
+@media (max-width: 1200px) {
+    .cabecalho{
+     padding: 10%;    
+    }
+    .cabecalho_menu{
+        justify-content: center;
+    }
+    .apresentacao {
+        padding: 5%;
+        flex-direction: column-reverse;
+    }
+    .apresentacao_conteudo{
+        width: auto;
+    }
+    .foto {
+        width: 40%;
+    }
+    .apresentacao_links_link {
+        width: 70%;
+        font-size: 30px;
+    }
+    .git_icon {
+    width: 10%;
+    height: auto;
+    }
+
+    .insta_icon {
+    width: 10%;
+    height: auto;
+    }
+
+
+}
